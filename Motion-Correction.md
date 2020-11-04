@@ -3,10 +3,10 @@
 3. To remove a file that has been added to the Files to Process list, select the file with the mouse and click the Remove button.
 4. Choose whether to use non-rigid motion correction or not. Non-rigid Motion Correction splits the field of view into a number of overlapping patches to correct for within-frame motion artifacts. While this can give more accurate results, it is considerably slower than rigid motion correction.
 5. Grid Size defines the size of each patch in pixels when using non-rigid motion correction. This option is not available if Non-rigid Motion Correction is not selected.
-6. Upsampling Factor defines the upsampling factor for subpixel registration.
-7. Max Shift defines the maximum rigid shift in pixels allowed in each direction.
-8. Initial Batch Size defines the number of frames from the beginning used for calculating the initial template.
-9. Bin Width defines the number of frames of each bin, over which the registered frames are averaged to update the template.
+6. Upsampling Factor defines the upsampling factor for subpixel registration. Higher values helps reducing the smearing effect while being slower. Usually no need to change.
+7. Max Shift defines the maximum rigid shift in pixels allowed in each direction. Consider increase this value when there is large amplitude of motion.
+8. Initial Batch Size defines the number of frames from the beginning used for calculating the initial template. Change this to a lower value if you run into memory issues.
+9. Bin Width defines the number of frames of each bin, over which the registered frames are averaged to update the template. Change this to a lower value if you run into memory issues.
 10. The Save Settings button allows the user to manually save all settings under a specific file name of one’s choosing. Settings are saved as .mat files. These include all settings in the Settings section. Note that EZcalcium will automatically save the settings into a .mat file (see below), so manually saving the settings is usually not necessary.
 11. The Load Settings button allows one to load all saved settings in future sessions. You can load the automatically generated .mat file (which is the same file that saves ROI Detection and ROI Refinement results) to check the settings used to generate the results.
 12. Once all settings are configured, click the Run Motion Correction button. Progress of motion correction will be displayed in MATLAB command window.
