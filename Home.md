@@ -11,5 +11,6 @@ From the main GUI, clicking on each of the three boxes will launch the correspon
 * [Motion Correction](https://github.com/porteralab/EZcalcium/wiki/Motion-Correction)
 * [ROI Detection](https://github.com/porteralab/EZcalcium/wiki/ROI-Detection)
 * [ROI Refinement](https://github.com/porteralab/EZcalcium/wiki/ROI-Refinement)
+* [ROI Matching](https://github.com/porteralab/EZcalcium/wiki/ROI-Matching)
 
 At any time, clicking on the Help button on the GUIs will direct you to this Wiki page.
