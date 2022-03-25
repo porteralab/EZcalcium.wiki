@@ -1,0 +1,1 @@
+1. From the initial GUI, click on the ROI Matching button to open the ROI Matching GUI.
